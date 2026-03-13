@@ -550,26 +550,26 @@ class EncryptedMessage {
 
         // Motivation text lines (exactly as requested)
         const motivationLines = [
-            "menjadi mahasiswa adalah privilege",
-            "keistimewaan yang tak semua anak muda diberkahi kesempatan",
-            "kalian adalah bagain dari 35% anak muda seusia kalian yang bisa merasakan bangku perkuliah",
-            "itu adalah kenikmatan sekaligus tanggung jawab",
-            "karna kalian adalah mahasiswa",
-            "MAHA DARI SISWA",
-            "KARNA KALIAN ADALAH GADJAH MADA MUDA",
-            "GENERASI PENERUS BANGSA"
+            "Hai Diva, apa kabar?",
+            "Bolehkah aku jujur padamu hari ini?",
+            "Setiap kali namamu terlintas di pikiranku,",
+            "ada senyum kecil yang tak sengaja muncul.",
+            "Kamu adalah alasan di balik hari-hariku yang lebih berwarna,",
+            "dan kehadiranmu adalah anugerah terindah yang pernah kutemui.",
+            "Aku ingin terus berada di sampingmu,",
+            "menjadi tempatmu pulang dan bercerita tentang dunia."
         ];
 
         // Encouraging words to show after main text (all at once)
         const encouragingText = `
-            Tetap semangat dalam menjalani perkuliahan!
-            Setiap tantangan adalah kesempatan untuk berkembang.
-            Jadilah mahasiswa yang tidak hanya pintar, tapi juga berkarakter.
-            Masa depan bangsa ada di tangan kalian. 
-            Belajarlah dengan tekun, berkarya dengan ikhlas.
-            Raih prestasi setinggi-tingginya.
+            Terima kasih sudah menjadi bagian dari hidupku.
+            Aku akan selalu ada di sini untuk mendukungmu,
+            menyayangimu dengan tulus dalam setiap langkahmu.
+            Jangan pernah ragu betapa berartinya kamu bagiku.
+            Kamu adalah segalanya bagiku, Diva.
 
-            By Humas dan Publikasi KASTAGAMA
+            Selamanya mencintaimu,
+            Seseorang yang mengagumimu
         `;
 
         let currentLineIndex = 0;
